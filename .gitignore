@@ -1,0 +1,11 @@
+# Datos reales de empleados: nunca se suben
+/*.csv
+mapeo_empleados.csv
+*.xlsx
+
+# Python y ejecutable
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
